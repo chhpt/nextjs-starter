@@ -35,7 +35,7 @@
   "devDependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@iconify-icon/react": "3.0.3",
+    "@iconify-icon/react": "3.0.6",
     "@tailwindcss/postcss": "4.1.17",
     "@types/node": "24.10.1",
     "@types/react": "19.2.7",
